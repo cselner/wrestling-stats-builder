@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 — 2026-12-09
+
+- Added a report option to hide the record-vs.-ranked column
+- Hiding ranked records also removes ranked-record text from individual wrestler sections, PDF notes, and SIDEARM HTML exports
+- Ranking data remains available when the option is turned back on
+
 ## 1.0.0 — 2026-12-08
 
 - First public Community Edition release

@@ -3,18 +3,18 @@
 Wrestling Stats Builder turns a season results file into printable wrestler statistics and mobile-friendly website code. It runs entirely in the browser, accepts CSV and XLSX files, and requires no installation or account.
 
 - **Live app:** <https://cselner.github.io/wrestling-stats-builder/>
-- **Offline kit:** [Download the Community Edition ZIP](downloads/Wrestling_Stats_Builder_Community_v1.0.0.zip)
+- **Offline kit:** [Download the Community Edition ZIP](downloads/Wrestling_Stats_Builder_Community_v1.0.1.zip)
 - **Starter workbook:** [Download the XLSX template](templates/results-template.xlsx)
 
 ## What it creates
 
 - A printable season summary and individual bout log
-- Records by overall, dual, tournament, and ranked opponent
+- Records by overall, dual, and tournament, with an optional ranked-opponent column
 - Win totals by decision, fall, technical fall, major decision, forfeit, medical forfeit, default, and disqualification
 - A mobile-friendly, JavaScript-free HTML export for SIDEARM and similar athletics websites
 - School-branded output with custom colors and a resizable logo watermark
 
-The ranked-opponent record follows the competition level selected in the app: Division I, Division II, Division III, NAIA, JUCO, or High School.
+The ranked-opponent record follows the competition level selected in the app: Division I, Division II, Division III, NAIA, JUCO, or High School. Users who do not track ranked opponents can turn that record off before printing or exporting website HTML.
 
 ## Quick start
 

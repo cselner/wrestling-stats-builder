@@ -1,0 +1,39 @@
+name: Bug report
+description: Report an import, calculation, printing, or export problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Please use synthetic or anonymized data. Do not post private athlete information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the exact Data checks message when available.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+    validations:
+      required: true
+  - type: dropdown
+    id: filetype
+    attributes:
+      label: Results file type
+      options:
+        - CSV
+        - XLSX
+        - Included sample
+    validations:
+      required: true
+

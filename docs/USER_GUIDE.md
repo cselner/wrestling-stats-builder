@@ -68,6 +68,8 @@ The app does not look up rankings or infer divisions. Use one ranking source con
 
 Set the school name, competition level, primary and accent colors, season label, report type, wrestler filter, and layout.
 
+Leave **Show record vs. ranked opponents** checked to include the ranked record in the season-summary table, wrestler headings, PDF notes, and website export. Uncheck it to remove all of those ranked-record references. The ranking data stays in the imported results and will reappear if the option is turned back on.
+
 An optional PNG, JPG, WebP, or SVG logo can appear in the top-right corner of every printed page. Use the watermark size and opacity sliders to prevent overlap with the report text.
 
 ## 6. Review data checks

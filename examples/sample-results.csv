@@ -1,0 +1,19 @@
+Date,Weight,Round,Winner,WinnerSchool,Score,Type,Loser,LoserSchool,City,State,Event,OpponentRank
+11/1/2026,125,Dual,Alex Rivera,Your School,8-3,DEC,Jordan Lee,Rival College,Example City,WI,Rival College @ Your School,4
+11/1/2026,133,Dual,Morgan Chen,Rival College,10-2,MD,Taylor Brooks,Your School,Example City,WI,Rival College @ Your School,2
+11/1/2026,141,Dual,Sam Patel,Your School,3-1,DEC,Chris Young,Rival College,Example City,WI,Rival College @ Your School,
+11/1/2026,149,Dual,Jamie Davis,Your School,18-3,TF,Riley Adams,Rival College,Example City,WI,Rival College @ Your School,
+11/8/2026,125,Champ. Prelim.,Alex Rivera,Your School,17-2,TF,Avery Brown,North Valley,Example City,WI,Example Open,
+11/8/2026,125,Quarterfinal,Cameron King,Central State,6-4,DEC,Alex Rivera,Your School,Example City,WI,Example Open,6
+11/8/2026,125,Cons. Prelim.,Alex Rivera,Your School,0-0,BYE,,,Example City,WI,Example Open,
+11/8/2026,125,Cons. Round 1,Alex Rivera,Your School,12-4,MD,Dakota Clark,West Tech,Example City,WI,Example Open,
+11/8/2026,125,5th Place Match,Alex Rivera,Your School,5-2,DEC,Quinn Parker,North Valley,Example City,WI,Example Open,
+11/8/2026,133,Champ. Round 1,Taylor Brooks,Your School,0-0,BYE,,,Example City,WI,Example Open,
+11/8/2026,133,Quarterfinal,Taylor Brooks,Your School,9-2,DEC,Logan Reed,Central State,Example City,WI,Example Open,
+11/8/2026,133,Semifinal,Taylor Brooks,Your School,4-2,DEC,Reese Carter,West Tech,Example City,WI,Example Open,3
+11/8/2026,133,1st Place Match,Parker Shaw,North Valley,7-5,DEC,Taylor Brooks,Your School,Example City,WI,Example Open,1
+11/8/2026,141,Champ. Round 1,Sam Patel,Your School,4-0 1:12,F,Rowan Green,West Tech,Example City,WI,Example Open,
+11/8/2026,141,Quarterfinal,Sam Patel,Your School,0-0,NC,Chris Young,Rival College,Example City,WI,Example Open,
+11/8/2026,149,Champ. Round 1,Jamie Davis,Your School,0-0,FOR,Casey Moore,Central State,Example City,WI,Example Open,
+11/8/2026,149,Quarterfinal,Jamie Davis,Your School,0-0,M FOR,Jordan Bell,West Tech,Example City,WI,Example Open,
+11/8/2026,149,Semifinal,Reese Carter,West Tech,3-2,DEC,Jamie Davis,Your School,Example City,WI,Example Open,
